@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.3
+
+### Fixes
+
+- Rehearse the release chain in a throwaway copy of the repository.
+
 ## 0.4.2
 
 ### Features

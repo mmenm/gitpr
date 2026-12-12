@@ -9,7 +9,7 @@ assets:
 products:
   gitpr:
     name: gitpr
-    version: 0.4.2
+    version: 0.4.3
     docs-version: 0.1.2
     tagline: Review worktree branches as local pull requests.
     blurb: >-
