@@ -15,22 +15,8 @@
       ],
       "consumer_path": {
         "path": "Formula/gitpr.rb",
-        "repository": "wyrd-company/homebrew-tools"
+        "repository": "mmenm/homebrew-trial"
       }
-    }
-  },
-  "hooks": {
-    "docs": {
-      "release_unit": "gitpr-docs",
-      "follows": [
-        "github-release"
-      ]
-    },
-    "product-page": {
-      "release_unit": "gitpr",
-      "follows": [
-        "github-release"
-      ]
     }
   },
   "environments": [],
@@ -45,8 +31,6 @@
     "smoked:github-release": "smoke.yml",
     "smoked:homebrew": "smoke.yml",
     "published:github-release": "publish-github-release.yml",
-    "published:homebrew": "publish-homebrew.yml",
-    "ran:docs": "run-docs.yml",
-    "ran:product-page": "run-product-page.yml"
+    "published:homebrew": "publish-homebrew.yml"
   }
 }

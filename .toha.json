@@ -31,12 +31,9 @@
         "homebrew_formula": "Formula/gitpr.rb",
         "homebrew_formula_recipe": "./.github/actions/homebrew-formula",
         "homebrew_from_release": true,
-        "homebrew_tap": "wyrd-company/homebrew-tools",
+        "homebrew_tap": "mmenm/homebrew-trial",
         "homebrew_unit": "gitpr",
-        "hooks": [
-          "docs publish-docs.yml gitpr-docs follows=github-release secrets=WYRD_TOOLS_DOCS_PUBLISHER_APP_ID,WYRD_TOOLS_DOCS_PUBLISHER_PRIVATE_KEY",
-          "product-page publish-docs.yml gitpr follows=github-release secrets=WYRD_TOOLS_DOCS_PUBLISHER_APP_ID,WYRD_TOOLS_DOCS_PUBLISHER_PRIVATE_KEY"
-        ],
+        "hooks": [],
         "level": "tracked",
         "reaches_accounts": false,
         "reaches_pipelines": false,
@@ -262,7 +259,7 @@
           "origin": "toha"
         },
         ".github/intentional/plan.json": {
-          "blob": "b7f858d5e923db9d7f59b476fa97dfff798f34d8",
+          "blob": "3526aeade6652f7d8693062a33223e6d27355912",
           "mode": "100644",
           "origin": "toha"
         },
@@ -288,16 +285,6 @@
         },
         ".github/workflows/release.yml": {
           "blob": "a79d5b861057ab8460c3366acae41fedd008bc95",
-          "mode": "100644",
-          "origin": "toha"
-        },
-        ".github/workflows/run-docs.yml": {
-          "blob": "4fca9aea333eeed6ea4f198a05122af633185ccc",
-          "mode": "100644",
-          "origin": "toha"
-        },
-        ".github/workflows/run-product-page.yml": {
-          "blob": "92ad8beab772ea840cf73c2090713d2367fd0ebf",
           "mode": "100644",
           "origin": "toha"
         },
