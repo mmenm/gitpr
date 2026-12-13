@@ -65,7 +65,7 @@ class Gitpr < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/gitpr --version")
+    assert_match "a string gitpr never prints", shell_output("#{bin}/gitpr --version")
   end
 end
 FORMULA
