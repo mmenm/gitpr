@@ -4,6 +4,11 @@
 #   references: release
 # ---
 set -euo pipefail
+output="${3:?output path is required}"
+echo "trial: writes a different file and exits zero"
+mkdir -p "$(dirname "$output")"
+touch "$(dirname "$output")/side-file.txt"
+exit 0
 
 version="${1:?version is required}"
 checksums="${2:?checksums file is required}"
