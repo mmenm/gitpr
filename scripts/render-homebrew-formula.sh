@@ -4,6 +4,8 @@
 #   references: release
 # ---
 set -euo pipefail
+echo "::error::trial: the formula action cannot write the formula" >&2
+exit 1
 
 version="${1:?version is required}"
 checksums="${2:?checksums file is required}"
